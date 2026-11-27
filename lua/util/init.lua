@@ -27,7 +27,6 @@ M.icons = {
     Array = ' ',
     Boolean = '󰨙 ',
     Class = ' ',
-    Codeium = '󰘦 ',
     Color = ' ',
     Control = ' ',
     Collapsed = ' ',
